@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>صفحة بيع احترافية</title>
+  <style>
+    /* Reset بسيط */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #0d6efd;
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+      font-size: 1.8rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .container {
+      max-width: 960px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero img {
+      max-width: 400px;
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .hero-content {
+      flex: 1 1 300px;
+      text-align: right;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      color: #0d6efd;
+    }
+    p.description {
+      font-size: 1.15rem;
+      margin-bottom: 1rem;
+      color: #555;
+    }
+    ul.features {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 1.5rem;
+    }
+    ul.features li {
+      background: #e7f1ff;
+      margin-bottom: 0.7rem;
+      padding: 0.7rem 1rem;
+      border-radius: 5px;
+      position: relative;
+      padding-right: 2rem;
+    }
+    ul.features li::after {
+      content: '✔';
+      position: absolute;
+      right: 10px;
+      color: #0d6efd;
+      font-weight: bold;
+    }
+    .price {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #198754;
+      margin-bottom: 1rem;
+    }
+    .price .old-price {
+      text-decoration: line-through;
+      color: #888;
+      font-size: 1.2rem;
+      margin-left: 10px;
+    }
+    .btn-buy {
+      background: #0d6efd;
+      color: white;
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      display: inline-block;
+      margin-bottom: 1.5rem;
+    }
+    .btn-buy:hover {
+      background: #084cd6;
+    }
+    .countdown {
+      font-size: 1.2rem;
+      color: #dc3545;
+      margin-bottom: 2rem;
+      font-weight: bold;
+    }
+    form.contact-form {
+      max-width: 400px;
+      margin: 0 auto 2rem;
+      text-align: right;
+    }
+    form input, form button {
+      width: 100%;
+      padding: 0.75rem;
+      margin-bottom: 1rem;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+    form button {
+      background: #198754;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    form button:hover {
+      background: #146c43;
+    }
+    .testimonials {
+      margin-top: 3rem;
+      text-align: right;
+    }
+    .testimonial {
+      background: #e7f1ff;
+      padding: 1rem 1.5rem;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      font-style: italic;
+      position: relative;
+    }
+    .testimonial::before {
+      content: '“';
+      font-size: 3rem;
+      color: #0d6efd;
+      position: absolute;
+      top: -10px;
+      right: 10px;
+    }
+    .testimonial-author {
+      margin-top: 0.7rem;
+      font-weight: bold;
+      font-style: normal;
+      text-align: left;
+      color: #0d6efd;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #666;
+      border-top: 1px solid #ddd;
+      margin-top: 3rem;
+    }
+    @media (max-width: 700px) {
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+      .hero-content {
+        text-align: center;
+      }
+      ul.features li::after {
+        right: auto;
+        left: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  منتجك الرائع
+</header>
+
+<div class="container">
+  <section class="hero">
+    <div class="hero-content">
+      <h1>احصل على أفضل منتج في السوق الآن!</h1>
+      <p class="description">
+        منتج عالي الجودة يلبي جميع احتياجاتك ويوفر لك تجربة لا تُنسى. لا تفوت الفرصة وابدأ الآن!
+      </p>
+      <ul class="features">
+        <li>جودة عالية ومصنوعة من مواد متينة</li>
+        <li>سهل الاستخدام ويوفر الوقت والجهد</li>
+        <li>دعم فني متوفر على مدار الساعة</li>
+        <li>توصيل سريع وآمن إلى باب منزلك</li>
+      </ul>
+      <div class="price">
+        <span class="current-price">199 ريال</span>
+        <span class="old-price">299 ريال</span>
+      </div>
+      <div class="countdown" id="countdown">
+        العرض ينتهي خلال: 00 يوم 00 ساعة 00 دقيقة 00 ثانية
+      </div>
+      <button class="btn-buy" onclick="alert('شكرًا لشرائك! سيتم التواصل معك قريبًا.')">اشترِ الآن</button>
+    </div>
+    <img src="https://via.placeholder.com/400x400.png?text=منتج+رائع" alt="صورة المنتج" />
+  </section>
+
+  <section class="contact">
+    <h2 style="text-align:right; margin-bottom:1rem;">اطلب المنتج الآن</h2>
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <input type="text" id="name" placeholder="الاسم الكامل" required />
+      <input type="email" id="email" placeholder="البريد الإلكتروني" required />
+      <input type="tel" id="phone" placeholder="رقم الهاتف" required pattern="[0-9+ ]+" />
+      <button type="submit">إرسال الطلب</button>
+    </form>
+  </section>
+
+  <section class="testimonials">
+    <h2 style="text-align:right;">آراء عملائنا</h2>
+    <div class="testimonial">
+      هذا المنتج فاق توقعاتي، أنصح به بشدة لكل من يريد جودة عالية وسرعة في التوصيل.
+      <div class="testimonial-author">- أحمد علي</div>
+    </div>
+    <div class="testimonial">
+      خدمة ممتازة ومنتج رائع بالفعل. سأشتري مرة أخرى بالتأكيد.
+      <div class="testimonial-author">- سارة محمد</div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  &copy; 2025 جميع الحقوق محفوظة
+</footer>
+
+<script>
+  const countdownEl = document.getElementById('countdown');
+  const offerEnd = new Date();
+  offerEnd.setDate(offerEnd.getDate() + 3);
+
+  function updateCountdown() {
+    const now = new Date();
+    const diff = offerEnd - now;
+
+    if (diff <= 0) {
+      countdownEl.textContent = 'انتهى العرض الخاص';
+      return;
+    }
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+
+    countdownEl.textContent = `العرض ينتهي خلال: ${String(days).padStart(2,'0')} يوم ${String(hours).padStart(2,'0')} ساعة ${String(minutes).padStart(2,'0')} دقيقة ${String(seconds).padStart(2,'0')} ثانية`;
+  }
+
+  setInterval(updateCountdown, 1000);
+  updateCountdown();
+
+  function handleSubmit(event) {
+    event.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+
+    if (!name || !email || !phone) {
+      alert('يرجى ملء جميع الحقول.');
+      return;
+    }
+
+    alert(`شكرًا لك يا ${name}! تم استلام طلبك. سنتواصل معك قريبًا.`);
+    event.target.reset();
+  }
+</script>
+
+</body>
+</html>
